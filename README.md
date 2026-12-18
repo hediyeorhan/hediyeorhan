@@ -14,6 +14,7 @@
 
 <div align="center">
 
+[![Website](https://img.shields.io/badge/hediyeorhan.com-0E1320?style=for-the-badge&logo=googlechrome&logoColor=white)](https://hediyeorhan.com)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/hediyeorhan/)
 
 </div>
